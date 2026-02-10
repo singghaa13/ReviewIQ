@@ -1,0 +1,14 @@
+pandas
+matplotlib
+seaborn
+wordcloud
+nltk
+scikit-learn
+spacy
+transformers
+torch
+selenium
+beautifulsoup4
+webdriver-manager
+requests
+notebook

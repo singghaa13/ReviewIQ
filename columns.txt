@@ -1,0 +1,1 @@
+['Event id', 'Opened date', 'CAUSAL_VERBATIM', 'CORRECTION_VERBATIM', 'CUSTOMER_VERBATIM', 'BUILD_DATE', 'BUILD_PLANT_DESC', 'CAUSAL_CD_DESC', 'COMPLAINT_CD_DESC', 'IN_USE_DATE', 'MAKE', 'MODEL', 'MODLYR', 'PLANT', 'Trigger', 'Failure Component', 'Failure Condition', 'Additional Context', 'Fix Component', 'Fix Condition']

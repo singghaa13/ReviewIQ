@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+*.csv
+!data/Hanuai_task2_assignment.csv
+!data/bestbuy_sentiment_output.csv
+!data/text_mining_output.csv
+# Exclude the environment if created locally
+env/
+venv/
